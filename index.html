@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DIRI International Photo Award 2026–2027 | US $5,000 Prize Pool · Free Entry</title>
+  <meta name="description" content="DIRI International Photo Award 2026–2027 — Free-to-enter international photography competition with US $5,000 in prizes across two themes. Organized by Darul Irfan Research Institute (DIRI) in international association with SSS & GPU.">
+  <meta property="og:title" content="DIRI International Photo Award 2026–2027 — US $5,000 · No Entry Fee">
+  <meta property="og:description" content="Open worldwide to professional and amateur photographers. Single photographs & 5–10 photo portfolios. Deadline: 31 January 2027.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f6f3ed;
+      --surface: #fffefa;
+      --ink: #1e1d1a;
+      --muted: #656057;
+      --line: #e5ddd0;
+      --gold: #9a7640;
+      --gold-soft: #f7f0e2;
+      --navy: #18253f;
+      --navy-hover: #24365b;
+      --ok: #1f6a3c;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+
+    /* Top Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 254, 250, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 13px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #e6c992;
+      display: grid;
+      place-items: center;
+      font: 700 18px 'Playfair Display', Georgia, serif;
+      flex-shrink: 0;
+      border: 1px solid #d5bc89;
+    }
+    .brand-title {
+      font: 700 15.5px/1.15 'Playfair Display', Georgia, serif;
+      color: var(--ink);
+    }
+    .brand-sub {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 2px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .nav-links a {
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--navy); }
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 20px;
+      border-radius: 9px;
+      font: 700 13px/1 'Inter', sans-serif;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s, background 0.15s, border-color 0.15s;
+      white-space: nowrap;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--navy); color: #fff; }
+    .btn-primary:hover { background: var(--navy-hover); }
+    .btn-gold { background: var(--gold); color: #fff; }
+    .btn-gold:hover { background: #836232; }
+    .btn-outline { background: var(--surface); color: var(--ink); border-color: #d6cbb8; }
+    .btn-outline:hover { border-color: var(--gold); background: var(--gold-soft); }
+    .btn-lg { padding: 14px 26px; font-size: 14px; border-radius: 10px; }
+
+    /* Container */
+    .wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 52px 0 38px;
+    }
+    .hero-card {
+      background: linear-gradient(145deg, #18253f 0%, #101a2e 100%);
+      color: #fff;
+      border-radius: 22px;
+      padding: 46px 42px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 22px 54px rgba(24, 37, 63, 0.16);
+    }
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 88% 18%, rgba(217, 188, 134, 0.18), transparent 46%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 34px;
+      align-items: center;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(217, 188, 134, 0.16);
+      border: 1px solid rgba(217, 188, 134, 0.38);
+      color: #ebd09b;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font: 700 42px/1.15 'Playfair Display', Georgia, serif;
+      margin: 0 0 14px;
+      letter-spacing: -0.01em;
+    }
+    .hero-sub {
+      font-size: 15.5px;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.84);
+      margin: 0 0 24px;
+      max-width: 580px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .hero-partners {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.68);
+      line-height: 1.6;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .hero-partners strong { color: #ebd09b; }
+
+    /* Prize + Countdown Panel */
+    .prize-panel {
+      background: rgba(255, 254, 250, 0.07);
+      border: 1px solid rgba(235, 208, 155, 0.28);
+      border-radius: 16px;
+      padding: 26px 24px;
+      text-align: center;
+    }
+    .prize-kicker {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #ebd09b;
+    }
+    .prize-amount {
+      font: 700 46px/1.05 'Playfair Display', Georgia, serif;
+      margin: 8px 0 6px;
+      color: #fff;
+    }
+    .prize-note {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.82);
+    }
+    .free-badge {
+      display: inline-block;
+      margin: 14px 0 18px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #1f6a3c;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .cd-title {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.66);
+      margin-bottom: 10px;
+    }
+    .cd-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    .cd-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 10px 4px;
+    }
+    .cd-box strong {
+      display: block;
+      font: 700 22px/1 'Playfair Display', Georgia, serif;
+      font-variant-numeric: tabular-nums;
+      color: #fff;
+    }
+    .cd-box span {
+      display: block;
+      margin-top: 4px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #ebd09b;
+    }
+
+    /* Sections */
+    .section {
+      padding: 36px 0;
+    }
+    .sec-head {
+      margin-bottom: 22px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .sec-head h2 {
+      font: 700 30px/1.2 'Playfair Display', Georgia, serif;
+      margin: 6px 0 8px;
+      color: var(--ink);
+    }
+    .sec-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14.5px;
+      max-width: 680px;
+    }
+
+    /* Themes */
+    .themes-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px 26px;
+      box-shadow: 0 8px 26px rgba(34, 28, 20, 0.04);
+    }
+    .theme-card {
+      border-top: 4px solid var(--gold);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .theme-card.navy { border-top-color: var(--navy); }
+    .theme-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    .theme-card h3 {
+      font: 700 22px/1.25 'Playfair Display', Georgia, serif;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .theme-card p {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tag {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid #e7d9bf;
+      color: #6b5025;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    /* Awards */
+    .awards-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+    .award-tile {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px 16px;
+      text-align: center;
+    }
+    .award-tile.first {
+      background: linear-gradient(180deg, #fcf8ee 0%, #f5ead4 100%);
+      border-color: #dec69a;
+    }
+    .award-tile span {
+      display: block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .award-tile strong {
+      display: block;
+      font: 700 24px/1.2 'Playfair Display', Georgia, serif;
+      color: var(--navy);
+      margin: 8px 0 6px;
+    }
+    .award-tile small {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    /* Hospitality Banner */
+    .hosp-banner {
+      background: linear-gradient(135deg, #fbf6ea 0%, #f2e5cb 100%);
+      border: 1px solid #dfc89e;
+      border-radius: 18px;
+      padding: 28px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .hosp-banner h3 {
+      font: 700 24px/1.2 'Playfair Display', Georgia, serif;
+      margin: 6px 0 8px;
+      color: var(--navy);
+    }
+    .hosp-banner p {
+      margin: 0;
+      font-size: 14px;
+      color: #4a4030;
+      max-width: 680px;
+    }
+    .hosp-date {
+      background: var(--navy);
+      color: #ebd09b;
+      padding: 14px 22px;
+      border-radius: 12px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .hosp-date span {
+      display: block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+    .hosp-date strong {
+      display: block;
+      font: 700 18px/1.3 'Playfair Display', Georgia, serif;
+      color: #fff;
+      margin-top: 4px;
+    }
+
+    /* Dates */
+    .dates-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .date-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .date-card span {
+      display: block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .date-card strong {
+      display: block;
+      font: 700 17px/1.3 'Playfair Display', Georgia, serif;
+      color: var(--navy);
+      margin: 7px 0 4px;
+    }
+    .date-card small {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Rules Accordion */
+    .rules-list {
+      display: grid;
+      gap: 10px;
+    }
+    details.rule-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 15px 18px;
+    }
+    details.rule-item summary {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--ink);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    details.rule-item summary::-webkit-details-marker { display: none; }
+    details.rule-item summary::after {
+      content: "+";
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--gold);
+    }
+    details.rule-item[open] summary::after { content: "−"; }
+    details.rule-item p {
+      margin: 10px 0 0;
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* Final CTA */
+    .cta-box {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 20px;
+      padding: 38px 32px;
+      text-align: center;
+    }
+    .cta-box h2 {
+      font: 700 30px/1.2 'Playfair Display', Georgia, serif;
+      margin: 0 0 10px;
+    }
+    .cta-box p {
+      margin: 0 auto 22px;
+      max-width: 600px;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 14.5px;
+    }
+    .cta-btns {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 44px;
+      padding: 28px 20px 36px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+    footer strong { color: var(--ink); }
+    footer a { color: var(--gold); font-weight: 600; text-decoration: none; }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .awards-grid { grid-template-columns: repeat(2, 1fr); }
+      .dates-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 640px) {
+      .hero-card { padding: 28px 20px; }
+      .hero h1 { font-size: 29px; }
+      .themes-grid, .awards-grid, .dates-grid { grid-template-columns: 1fr; }
+      .topbar-inner { padding: 11px 14px; gap: 10px; }
+      .nav-cta .btn-outline { display: none; }
+      .nav-cta .btn-primary { padding: 9px 13px; font-size: 12px; }
+      .brand-title { font-size: 14px; }
+      .brand-sub { font-size: 9px; letter-spacing: 0.08em; }
+      .btn-lg { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">D</div>
+        <div>
+          <div class="brand-title">DIRI International Photo Award</div>
+          <div class="brand-sub">2026–2027 Edition · No Entry Fee</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#themes">Themes</a>
+        <a href="#awards">Prizes</a>
+        <a href="#hospitality">Hospitality</a>
+        <a href="#dates">Dates</a>
+        <a href="#rules">Rules</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-outline" href="https://script.google.com/macros/s/AKfycbwucazPuHLov7sMchDAgxKWuAL1nFZphaAjWMWo00x6H0ag4qycCtMRpkzbwnEsbZ6K/exec?participant=portal" target="_blank" rel="noopener">Participant Portal</a>
+        <a class="btn btn-primary" href="https://script.google.com/macros/s/AKfycbwucazPuHLov7sMchDAgxKWuAL1nFZphaAjWMWo00x6H0ag4qycCtMRpkzbwnEsbZ6K/exec" target="_blank" rel="noopener">Submit Now &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-pill">International Photography Competition · Free Entry</div>
+            <h1>Stories of Faith, Culture &amp; Human Connection</h1>
+            <p class="hero-sub">
+              The <strong>DIRI International Photo Award 2026–2027</strong> invites professional and amateur photographers worldwide to share powerful visual stories celebrating spiritual heritage, sacred traditions, and human devotion.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-gold btn-lg" href="https://script.google.com/macros/s/AKfycbwucazPuHLov7sMchDAgxKWuAL1nFZphaAjWMWo00x6H0ag4qycCtMRpkzbwnEsbZ6K/exec" target="_blank" rel="noopener">Submit Your Entries Now &rarr;</a>
+              <a class="btn btn-outline btn-lg" href="https://script.google.com/macros/s/AKfycbwucazPuHLov7sMchDAgxKWuAL1nFZphaAjWMWo00x6H0ag4qycCtMRpkzbwnEsbZ6K/exec?participant=portal" target="_blank" rel="noopener">Participant Portal Sign In</a>
+            </div>
+            <div class="hero-partners">
+              <strong>Organized by:</strong> Darul Irfan Research Institute (DIRI)<br>
+              <strong>In Collaboration with:</strong> Bangladesh Photographic Society (BPS), Chattogram Photographic Society (CPS) &amp; Photobank Gallery (PBG)<br>
+              <strong>In International Association with:</strong> Sille Sanat Sarayi (SSS) &amp; Global Photographic Union (GPU)
+            </div>
+          </div>
+
+          <aside class="prize-panel" aria-label="Prize Pool and Deadline Countdown">
+            <div class="prize-kicker">Total Prize Pool</div>
+            <div class="prize-amount">US $5,000</div>
+            <div class="prize-note">US $2,500 awarded independently per theme</div>
+            <div class="free-badge">No Entry Fee · Open Worldwide</div>
+            <div class="cd-title">Submission Deadline · 31 January 2027</div>
+            <div class="cd-grid" aria-live="polite">
+              <div class="cd-box"><strong id="cdD">--</strong><span>Days</span></div>
+              <div class="cd-box"><strong id="cdH">--</strong><span>Hours</span></div>
+              <div class="cd-box"><strong id="cdM">--</strong><span>Mins</span></div>
+              <div class="cd-box"><strong id="cdS">--</strong><span>Secs</span></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Themes -->
+    <section class="section" id="themes">
+      <div class="sec-head">
+        <div class="eyebrow">Official Competition Themes</div>
+        <h2>Two Global Themes · Single &amp; Portfolio Formats</h2>
+        <p>Participants may enter Theme 01, Theme 02, or both—with up to 5 Single Photographs and 1 Portfolio (5–10 photographs) per theme.</p>
+      </div>
+      <div class="themes-grid">
+        <article class="card theme-card">
+          <div>
+            <div class="theme-meta"><span>Theme 01</span><span>US $2,500 Allocation</span></div>
+            <h3>Mystic Tradition in World Religions</h3>
+            <p>Single photographs or documentary photo stories/portfolios exploring spiritual practices, sacred rituals, sacred landscapes, devotion, contemplative traditions, and mystical expressions across world religions.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Spiritual Practice</span>
+            <span class="tag">Sacred Ritual</span>
+            <span class="tag">Devotion</span>
+            <span class="tag">Sacred Landscape</span>
+          </div>
+        </article>
+
+        <article class="card theme-card navy">
+          <div>
+            <div class="theme-meta"><span>Theme 02</span><span>US $2,500 Allocation</span></div>
+            <h3>Maizbhandari Sufi Activities / Rituals around the Globe</h3>
+            <p>Single photographs or documentary photo stories/portfolios capturing Maizbhandari Sufi heritage and activities worldwide—including the annual Urs Sharif, local and international branches (Astana/Khanqah), Zikr and Sama gatherings, seminars, humanitarian services, and spiritual congregations.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Urs Sharif</span>
+            <span class="tag">Astana / Khanqah</span>
+            <span class="tag">Zikr &amp; Sama</span>
+            <span class="tag">Community Service</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section class="section" id="awards">
+      <div class="sec-head">
+        <div class="eyebrow">Awards &amp; Recognition</div>
+        <h2>Prizes Awarded Independently Per Theme</h2>
+        <p>US $2,500 is allocated to each official theme (US $5,000 total), alongside medals, official certificates, and international gallery exhibition.</p>
+      </div>
+      <div class="awards-grid">
+        <div class="award-tile first">
+          <span>First Prize</span>
+          <strong>US $1,000</strong>
+          <small>Portfolio only (5–10 photos) · Medal &amp; Certificate</small>
+        </div>
+        <div class="award-tile">
+          <span>Second Prize</span>
+          <strong>US $500</strong>
+          <small>Single or Portfolio · Medal &amp; Certificate</small>
+        </div>
+        <div class="award-tile">
+          <span>Third Prize</span>
+          <strong>US $400</strong>
+          <small>Single or Portfolio · Medal &amp; Certificate</small>
+        </div>
+        <div class="award-tile">
+          <span>Honourable Mention</span>
+          <strong>6 &times; $100</strong>
+          <small>6 Awards per theme · Medal &amp; Certificate</small>
+        </div>
+        <div class="award-tile">
+          <span>Exhibition</span>
+          <strong>Gallery Show</strong>
+          <small>Acceptance Certificate &amp; Online Publication</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Hospitality -->
+    <section class="section" id="hospitality">
+      <div class="hosp-banner">
+        <div>
+          <div class="eyebrow">Special Hospitality · Annual Urs Sharif</div>
+          <h3>Photograph the Urs Sharif at Maizbhandar Darbar Sharif</h3>
+          <p>Photographers visiting Maizbhandar Darbar Sharif to document annual Urs activities and create a 5–10 photograph portfolio will be provided accommodation and complimentary meals by the Darbar Sharif authorities.</p>
+        </div>
+        <div class="hosp-date">
+          <span>Hospitality Window</span>
+          <strong>14–24 January 2027</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Important Dates -->
+    <section class="section" id="dates">
+      <div class="sec-head">
+        <div class="eyebrow">Official Contest Calendar</div>
+        <h2>Important Dates &amp; Schedule</h2>
+        <p>All submission and editing deadlines follow Bangladesh Standard Time (Asia/Dhaka, UTC+6).</p>
+      </div>
+      <div class="dates-grid">
+        <div class="date-card">
+          <span>Hospitality Window</span>
+          <strong>14–24 January 2027</strong>
+          <small>Accommodation &amp; meals during Urs photography</small>
+        </div>
+        <div class="date-card">
+          <span>Submission &amp; Edit Deadline</span>
+          <strong>31 January 2027</strong>
+          <small>11:59 PM (Asia/Dhaka) · Free entry</small>
+        </div>
+        <div class="date-card">
+          <span>Judging &amp; Results</span>
+          <strong>Feb – Mar 2027</strong>
+          <small>Blind jury evaluation &amp; official notification</small>
+        </div>
+        <div class="date-card">
+          <span>Exhibition &amp; Ceremony</span>
+          <strong>26–31 March 2027</strong>
+          <small>Gallery exhibition &amp; award presentation</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rules & Technical Specs -->
+    <section class="section" id="rules">
+      <div class="sec-head">
+        <div class="eyebrow">Conditions of Entry</div>
+        <h2>Technical Specifications &amp; Entry Rules</h2>
+        <p>Please review the official guidelines before uploading your photographs.</p>
+      </div>
+      <div class="rules-list">
+        <details class="rule-item" open>
+          <summary>Eligibility &amp; Entry Fee</summary>
+          <p>The competition is open worldwide to all amateur and professional photographers. Entry is <strong>100% free</strong> with no submission fees of any kind.</p>
+        </details>
+        <details class="rule-item">
+          <summary>Submission Format &amp; Quantity</summary>
+          <p><strong>Single Entry:</strong> 1–5 individual photographs per theme (Colour, Monochrome, or Mixed), each with its own title and caption.<br><strong>Portfolio Entry:</strong> Up to 1 cohesive portfolio per theme consisting of 5–10 photographs telling a unified visual story, accompanied by a Portfolio Title and Artist Statement (max 150 words). A portfolio is optional; it is required only for First Prize eligibility. Maximum 30 photographs in total across both themes.</p>
+        </details>
+        <details class="rule-item">
+          <summary>Image File Requirements (JPG/JPEG, 2,000–4,000 px, Max 10 MB)</summary>
+          <p>Photographs must be submitted in <strong>JPG / JPEG</strong> format only. The longest side must measure between <strong>2,000 pixels and 4,000 pixels</strong> inclusive. Maximum file size is <strong>10 MB</strong> per photograph (recommended ≤ 7 MB). No watermarks, borders, or signatures on images.</p>
+        </details>
+        <details class="rule-item">
+          <summary>Authenticity, Copyright &amp; AI Policy</summary>
+          <p>Entrants must be the sole author and copyright holder of all submitted works. <strong>AI-generated or synthetic images are strictly prohibited.</strong> Shortlisted finalists may be requested to submit original RAW/unedited camera files for verification. Photographers retain full copyright of their work.</p>
+        </details>
+        <details class="rule-item">
+          <summary>Editing Submissions &amp; Participant Portal</summary>
+          <p>After submitting, you will receive a personal Participant Portal link and activation code by email. You may sign in anytime to review, add, or update your photographs and captions until <strong>31 January 2027</strong>.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section">
+      <div class="cta-box">
+        <h2>Ready to Share Your Visual Story?</h2>
+        <p>Submit your photographs directly through our official encrypted Submission Portal—free to enter, open worldwide.</p>
+        <div class="cta-btns">
+          <a class="btn btn-gold btn-lg" href="https://script.google.com/macros/s/AKfycbwucazPuHLov7sMchDAgxKWuAL1nFZphaAjWMWo00x6H0ag4qycCtMRpkzbwnEsbZ6K/exec" target="_blank" rel="noopener">Open Official Submission Portal &rarr;</a>
+          <a class="btn btn-outline btn-lg" href="https://script.google.com/macros/s/AKfycbwucazPuHLov7sMchDAgxKWuAL1nFZphaAjWMWo00x6H0ag4qycCtMRpkzbwnEsbZ6K/exec?participant=portal" target="_blank" rel="noopener">Sign In to Participant Portal</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>Contest Chair:</strong> Shoeb Faruquee — Founder &amp; CEO, Photobank Gallery | President, Chattogram Photographic Society</div>
+    <div>Official Secretariat Support: <a href="mailto:support.diriphotoaward2026@gmail.com">support.diriphotoaward2026@gmail.com</a></div>
+    <div style="margin-top:8px;">&copy; 2026 DIRI International Photo Award 2026–2027 (DIRI). All Rights Reserved.</div>
+    <div>Platform Designed, Developed &amp; Managed by <a href="https://www.facebook.com/AshfaqueFaruquee" target="_blank" rel="noopener noreferrer">Ashfaque Mohammad Faruquee</a></div>
+  </footer>
+
+  <script>
+    (function () {
+      var targetMs = new Date("2027-01-31T23:59:59+06:00").getTime();
+      function pad(n) { return n < 10 ? "0" + n : String(n); }
+      function tick() {
+        var diff = Math.max(0, targetMs - Date.now());
+        var total = Math.floor(diff / 1000);
+        document.getElementById("cdD").textContent = pad(Math.floor(total / 86400));
+        document.getElementById("cdH").textContent = pad(Math.floor((total % 86400) / 3600));
+        document.getElementById("cdM").textContent = pad(Math.floor((total % 3600) / 60));
+        document.getElementById("cdS").textContent = pad(total % 60);
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
+  </script>
+</body>
+</html>
